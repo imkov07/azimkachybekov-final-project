@@ -71,7 +71,6 @@ int main()
     loadTrack();
 
     while (!WindowShouldClose()) {
-        TraceLog(LOG_INFO, "DRAWING");
         update();
 
         BeginDrawing();
