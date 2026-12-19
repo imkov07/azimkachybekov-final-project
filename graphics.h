@@ -106,6 +106,26 @@ inline void drawEndScreen()
     };
     drawText(scoreText);
 
+    Text maxcombotext = {
+        "Max combo: " + std::to_string(maxCombo),
+        WHITE,
+        &defaultFont,
+        40.0f,
+        3.0f,
+        { 0.5f, 0.6f }
+    };
+    drawText(maxcombotext);
+
+    Text missestext = {
+        "You missed: " + std::to_string(misses),
+        WHITE,
+        &defaultFont,
+        40.0f,
+        3.0f,
+        { 0.5f, 0.7f }
+    };
+    drawText(missestext);
+
     // TODO
 
     drawText(endSubtitle);
