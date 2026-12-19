@@ -23,14 +23,17 @@ void update()
         checkForLateKeys();
 
         if (dtmsSince(startTime) > track[trackSize - 1].timestamp + trackSpacing) {
-            programState = playingState
+            programState = playingState;
         }
 
         break;
     case endState:
         if (IsKeyPressed(KEY_ENTER)) {
             programState = menuState;
-            // TODO
+            maxCombo = 0;
+            score = 0;
+            combo = 0;
+            misses = 0;
         }
         break;
     }
