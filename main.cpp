@@ -75,7 +75,7 @@ int main()
 
         BeginDrawing();
 
-        ClearBackground(BLACK);
+        ClearBackground(RED);
         draw();
 
         EndDrawing();
