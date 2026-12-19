@@ -23,7 +23,7 @@ void update()
         checkForLateKeys();
 
         if (dtmsSince(startTime) > track[trackSize - 1].timestamp + trackSpacing) {
-            programState = playingState;
+            programState = endState;
         }
 
         break;
