@@ -65,6 +65,18 @@ inline void drawFretboard()
     const float barStep = barsDistance * mTime;
     const long long cTime = dtmsSince(startTime);
 
+    float barInf = std::fmod(static_cast<float>(cTime) * mTime, barStep);
+    if (barInf < 0.0f)
+    {
+        barInf += barStep
+    }
+    
+    for (float y = yLimit - barStep + barInf; y >= 0.0f; y -= barStep)
+    {
+        DrawLineEx({ xOffset, y }, { xOffset + 4.0f * keySize, y }, barsWidth, WHITE);
+    }
+    
+
     for (int i = 0; i < 4; ++i) {
         const float stringX = xOffset + i * keySize + keySize * 0.5f;
         DrawLineEx({ stringX, 0 }, { stringX, yLimit }, stringWidth, WHITE);
