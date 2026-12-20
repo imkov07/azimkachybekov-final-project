@@ -47,9 +47,15 @@ inline void registerKeyPress(unsigned int key)
             play(key4Sound);
             break;
         }
-        // TODO
+        score++;
+        combo++;
+        if (combo > maxCombo)
+        {
+            maxCombo = combo;
+        }
+        
     } else {
-        play(keyMissSound)
+        play(keyMissSound);
     }
 }
 
@@ -60,7 +66,9 @@ inline void checkForLateKeys()
         if (track[i].type != KEY_NULL && ms > track[i].timestamp) {
             if (ms - track[i].timestamp > reactionEpsilon + forgivenessEpsilon) {
                 track[i].type = KEY_NULL;
-                // TODO
+                play(keyMissSound);
+                combo = 0;
+                misses++;
             }
         }
     }
