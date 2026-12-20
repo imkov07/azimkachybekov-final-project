@@ -34,7 +34,18 @@ inline void registerKeyPress(unsigned int key)
 {
     if (isValidStroke(key, dtmsSince(startTime))) {
         switch (key) {
-        // TODO
+        case KEY_ONE:
+            play(key1Sound);
+            break;
+        case KEY_TWO:
+            play(key2Sound);
+            break;
+        case KEY_THREE:
+            play(key3Sound);
+            break;
+        case KEY_FOUR:
+            play(key4Sound);
+            break;
         }
         // TODO
     } else {
