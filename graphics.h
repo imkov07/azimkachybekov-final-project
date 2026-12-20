@@ -89,20 +89,20 @@ inline void drawKeys()
         const float dt = static_cast<float>(track[i].timestamp - currentTime);
         const float y = yLimit - (movementSpeed * dt) - 0.5f * keySize;
 
-        switch ()
+        switch (type)
         {
         case KEY_ONE: 
-            drawTexture(key1Texture);
+            key1Texture, { xOffset + 1 * keySize, y}, keySize;
             break;
         case KEY_TWO: 
-            drawTexture(key2Texture);
+            key2Texture, { xOffset + 1 * keySize, y}, keySize;
             break;
         case KEY_THREE: 
-            drawTexture(key3Texture);
-            break;
+            key3Texture, { xOffset + 1 * keySize, y}, keySize;
+            break;;
         case KEY_FOUR: 
-            drawTexture(key4Texture);
-            break;      
+            key4Texture, { xOffset + 1 * keySize, y}, keySize;
+            break;   
         default:
             break;
         }
