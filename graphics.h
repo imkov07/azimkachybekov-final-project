@@ -1,6 +1,6 @@
 #ifndef GRAPHICS_H
 #define GRAPHICS_H
-
+#include <cmath>
 #include "globals.h"
 
 inline void drawText(const Text& text)
