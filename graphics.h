@@ -68,7 +68,7 @@ inline void drawFretboard()
     float barInf = std::fmod(static_cast<float>(cTime) * mTime, barStep);
     if (barInf < 0.0f)
     {
-        barInf += barStep
+        barInf += barStep;
     }
     
     for (float y = yLimit - barStep + barInf; y >= 0.0f; y -= barStep)
