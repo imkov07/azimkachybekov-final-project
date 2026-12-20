@@ -49,7 +49,7 @@ inline void registerKeyPress(unsigned int key)
         }
         // TODO
     } else {
-        // TODO
+        play(keyMissSound)
     }
 }
 
