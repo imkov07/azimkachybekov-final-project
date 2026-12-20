@@ -81,7 +81,12 @@ inline void drawKeys()
     for (int i = trackSize - 1; i >= 0; i--) {
         const KeyboardKey type = track[i].type;
 
-        // TODO
+        if (type == KEY_NULL)
+        {
+            continue;
+        }
+        
+        const float dt = static_cast<float>(track[i].timestamp - currentTime);
     }
 }
 

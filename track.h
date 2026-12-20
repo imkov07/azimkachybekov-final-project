@@ -56,6 +56,8 @@ inline void registerKeyPress(unsigned int key)
         
     } else {
         play(keyMissSound);
+        combo = 0;
+        misses++;
     }
 }
 
