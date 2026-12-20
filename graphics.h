@@ -87,6 +87,7 @@ inline void drawKeys()
         }
         
         const float dt = static_cast<float>(track[i].timestamp - currentTime);
+        const float y = yLimit - (movementSpeed * dt) - 0.5 * yLimit;
     }
 }
 
