@@ -92,16 +92,16 @@ inline void drawKeys()
         switch (type)
         {
         case KEY_ONE: 
-            drawTexture(key1Texture, { xOffset + 1 * keySize, y }, keySize);
+            drawTexture(key1Texture, { xOffset + 0 * keySize, y }, keySize);
             break;
         case KEY_TWO: 
-            drawTexture(key2Texture, { xOffset + 2 * keySize, y }, keySize);
+            drawTexture(key2Texture, { xOffset + 1 * keySize, y }, keySize);
             break;
         case KEY_THREE: 
-            drawTexture(key3Texture, { xOffset + 3 * keySize, y }, keySize);
+            drawTexture(key3Texture, { xOffset + 2 * keySize, y }, keySize);
             break;
         case KEY_FOUR: 
-            drawTexture(key4Texture, { xOffset + 4 * keySize, y }, keySize);
+            drawTexture(key4Texture, { xOffset + 3 * keySize, y }, keySize);
             break;   
         default:
             break;
