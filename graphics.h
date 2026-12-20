@@ -61,10 +61,9 @@ inline void drawFretboard()
     const float xOffset = screenSize.x / 2.0f - 2.0f * keySize;
     const float yLimit = screenSize.y * bridgeOffset;
 
-    const long long mTime = keySize / static_cast<float>(reactionEpsilon * 2);
-    const float barstep = barsDistance * mTime;
-    const float cTime = dtmsSince(startTime);
-    const float barStep = barsDistance * ;
+    const float mTime = keySize / static_cast<float>(reactionEpsilon * 2);
+    const float barStep = barsDistance * mTime;
+    const long long cTime = dtmsSince(startTime);
 
     for (int i = 0; i < 4; ++i) {
         const float stringX = xOffset + i * keySize + keySize * 0.5f;
